@@ -9,10 +9,10 @@
   },
   "packageManager": "pnpm@10.33.0",
   "scripts": {
-    "dev": "node init && pnpm --parallel --filter \"./apps/*\" run \"/^dev(:s3)?$/\"",
-    "dev:web": "node init && pnpm --filter @coboard/web dev",
-    "dev:server": "node init && pnpm --filter @coboard/server dev",
-    "build": "node init && pnpm --filter @coboard/shared build && pnpm --filter @coboard/web build && pnpm --filter @coboard/server build",
+    "dev": "pnpm --parallel --filter \"./apps/*\" run \"/^dev(:s3)?$/\"",
+    "dev:web": "pnpm --filter @coboard/web dev",
+    "dev:server": "pnpm --filter @coboard/server dev",
+    "build": "pnpm --filter @coboard/shared build && pnpm --filter @coboard/web build && pnpm --filter @coboard/server build",
     "typecheck": "tsc --build --force && tsc --noEmit -p apps/web",
     "lint": "eslint . --max-warnings 0",
     "lint:fix": "eslint . --fix",
@@ -33,7 +33,7 @@
     "db:restore": "bash scripts/restore.sh",
     "db:test-restore": "bash scripts/test-restore.sh",
     "fixtures:generate": "tsx scripts/generate-stress-board.ts",
-    "dev:s3": "node init && pnpm --filter @coboard/server dev:s3",
+    "dev:s3": "pnpm --filter @coboard/server dev:s3",
     "lighthouse": "tsx scripts/lighthouse.ts"
   },
   "pnpm": {
