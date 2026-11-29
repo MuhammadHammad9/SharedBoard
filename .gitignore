@@ -36,4 +36,7 @@ pnpm-debug.log*
 # Prisma generated client
 packages/**/generated/
 apps/server/src/generated/
+
+# Local environment files hold secrets
+.env*.local
 config.bat
