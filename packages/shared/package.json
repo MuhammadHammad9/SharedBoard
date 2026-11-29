@@ -9,7 +9,7 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "build": "node init && tsc --build",
+    "build": "tsc --build",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
