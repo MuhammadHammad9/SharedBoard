@@ -48,4 +48,7 @@ backups/
 
 # Local Claude Code agent worktrees
 .claude/worktrees/
+
+# Local environment files hold secrets
+.env*.local
 config.bat
